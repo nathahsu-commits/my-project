@@ -1,0 +1,17 @@
+[
+null,
+{"id":1,"expanded":true,"name":"MAP001","order":1,"parentId":0,"scrollX":893.4545454545455,"scrollY":488.72727272727275},
+{"id":2,"expanded":true,"name":"世界 1","order":2,"parentId":1,"scrollX":3128,"scrollY":2720},
+{"id":3,"expanded":true,"name":"森林城鎮","order":3,"parentId":2,"scrollX":1088,"scrollY":1280},
+{"id":4,"expanded":false,"name":"堡壘","order":12,"parentId":2,"scrollX":1366.6666666666667,"scrollY":1758.6666666666667},
+{"id":5,"expanded":false,"name":"山村","order":13,"parentId":2,"scrollX":1535.111111111111,"scrollY":1720.888888888889},
+{"id":6,"expanded":false,"name":"房子 1","order":4,"parentId":3,"scrollX":1092,"scrollY":597.3333333333334},
+{"id":7,"expanded":false,"name":"房子 2","order":5,"parentId":3,"scrollX":832,"scrollY":640},
+{"id":8,"expanded":false,"name":"大房子 1F","order":6,"parentId":3,"scrollX":1081.3333333333333,"scrollY":842.6666666666666},
+{"id":9,"expanded":false,"name":"大房子 2F","order":7,"parentId":3,"scrollX":1081.3333333333333,"scrollY":842.6666666666666},
+{"id":10,"expanded":false,"name":"旅社 1F","order":8,"parentId":3,"scrollX":1081.3333333333333,"scrollY":597.3333333333334},
+{"id":11,"expanded":false,"name":"旅社 2F","order":9,"parentId":3,"scrollX":1081.3333333333333,"scrollY":597.3333333333334},
+{"id":12,"expanded":false,"name":"熔岩窟","order":14,"parentId":2,"scrollX":2433,"scrollY":1464},
+{"id":13,"expanded":false,"name":"武器商店","order":10,"parentId":3,"scrollX":893.4545454545455,"scrollY":488.72727272727275},
+{"id":14,"expanded":false,"name":"盔甲商店","order":11,"parentId":3,"scrollX":1092,"scrollY":597.3333333333334}
+]
